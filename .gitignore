@@ -1,0 +1,5 @@
+.env
+venv
+legal_db
+__pycache__
+test.ipynb
